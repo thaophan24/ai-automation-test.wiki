@@ -1,4 +1,4 @@
-## UI/API Automation Test Framework with AI Integration (TypeScript)
+**UI/API Automation Test Framework with AI Integration (TypeScript)**
 
 **1. Intelligent Test Feature Generation & Optimization**
 - Leverage AI (ChatGPT) to generate comprehensive test scenarios/features directly from documentation and UI designs.
